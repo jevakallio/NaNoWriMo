@@ -8,7 +8,7 @@ Here for the first time? [Start reading here!](https://jevakallio.github.io/NaNo
 
 ## Synopsis
 
-Wint Webster and technology just don't get along. An editor of a once prestigious newspaper, his way of life is constantly under threat by the Internet attention economy. The last straw comes when his new boss, the mysterious Silicon Valley magnate Zee Chakramurthy reveals their latest "innovation": an Artificial Intelligence algorithm that will soon write the news for him, truth and decency be damned.
+Wint Webster and computers just don't get along. An editor of a once prestigious newspaper, his way of life is constantly under threat by the Internet attention economy. The last straw comes when his new boss, the mysterious Silicon Valley magnate Zee Chakramurthy reveals their latest "innovation": an Artificial Intelligence algorithm that will soon write the news for him, truth and decency be damned.
 
 Then, one day Wint discovers the solution to all his problems: A long-forgotten Bitcoin wallet with enough money to buy out the entire paper.
 
@@ -70,7 +70,7 @@ _Read the [detailed changelog here](CHANGELOG.md)._
 
 You can read my daily chapters starting November 1st. I'll try to write most days, finishing at over 50,000 words on November 30th as per the rules of [NaNoWriMo](http://nanowrimo.org).
 
-Head on over to the [formatted version of the book](https://jevakallio.github.io/NaNoWriMo) to start reading, and [follow @wallet_novel on Twitter](https://twitter.com/wallet_novel) for updates throughout the month.
+Head on over to the [formatted version of the book](https://jevakallio.github.io/NaNoWriMo) to start reading, and [follow @wallet\_novel on Twitter](https://twitter.com/wallet_novel) for updates throughout the month.
 
 ### Where can I read it?
 
@@ -110,6 +110,6 @@ Why not!
 
 ### LICENSE
 
-Despite being freely available to read on the Internet, the author reserves all intellectual property rights to the book and any other material in the GitHub repository at https://github.com/jevakallio/NaNoWriMo . He is too lazy trying to figure out how to express that in legal language, but basically that means you can not reprint or distribute this book in any form, for free or for profit, other than on [this website](https://jevakallio.github.io/NaNoWriMo).
+Despite being freely available to read on the Internet, the author reserves all intellectual property rights to the book and any other material in the GitHub repository at [https://github.com/jevakallio/NaNoWriMo](https://github.com/jevakallio/NaNoWriMo) . He is too lazy trying to figure out how to express that in legal language, but basically that means you can not reprint or distribute this book in any form, for free or for profit, other than on [this website](https://jevakallio.github.io/NaNoWriMo).
 
 All contributions to this book, either in form of GitHub issues or pull requests become the author's sole property (this is the point where he's trying to sound fancy and legalese-y, and realised he has no idea what he is doing so he's changing tone for the next sentence) and he gets to do whatever he wants with them, and that's just the way _that_ goes.
