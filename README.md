@@ -70,7 +70,7 @@ _Read the [detailed changelog here](CHANGELOG.md)._
 
 You can read my daily chapters starting November 1st. I'll try to write most days, finishing at over 50,000 words on November 30th as per the rules of [NaNoWriMo](http://nanowrimo.org).
 
-Head on over to the [formatted version of the book](https://jevakallio.github.io/NaNoWriMo) to start reading, and [follow @wallet_novel on Twitter](https://twitter.com/wallet_novel) for updates throughout the month.
+Head on over to the [formatted version of the book](https://jevakallio.github.io/NaNoWriMo) to start reading, and [follow @wallet\_novel on Twitter](https://twitter.com/wallet_novel) for updates throughout the month.
 
 ### Where can I read it?
 
